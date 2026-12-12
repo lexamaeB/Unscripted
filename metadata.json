@@ -1,0 +1,6 @@
+{
+  "name": "Unscripted",
+  "description": "A branching Telltale-style text RPG about an ordinary guy who discovers reality is a glitching simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

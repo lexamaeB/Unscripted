@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Unscripted</string>
+    <string name="tagline">REALITY IS BUFFERING. YOU JUST WOKE UP.</string>
+    <string name="protagonist_subtitle">Evan Mercer • Sector 04 Archive Clerk</string>
+    <string name="continue_story">Continue Story</string>
+    <string name="new_awakening">New Awakening</string>
+    <string name="save_slots">Save Slots</string>
+    <string name="glitch_codex">Glitch Codex</string>
+    <string name="character_dossier">Characters</string>
+    <string name="rpg_status">Status &amp; Gear</string>
+    <string name="tension_timer_label">Timed Telltale Decisions</string>
+    <string name="glitch_detected">REALITY GLITCH DETECTED</string>
+    <string name="analyze_glitch">Analyze</string>
+    <string name="ignore_glitch">Ignore</string>
+    <string name="hide_glitch">Hide</string>
+    <string name="tap_to_reveal">Tap narrative to reveal all</string>
+    <string name="episode_complete">EPISODE FINALE</string>
+    <string name="play_again">Replay &amp; Explore Branches</string>
+    <string name="back_to_title">Return to Title</string>
+</resources>
